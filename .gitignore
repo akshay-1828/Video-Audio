@@ -1,0 +1,26 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*
+
+# Python
+backend/venv/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables (DO NOT COMMIT)
+backend/.env
+.env
+*.env
+
+# Application temp folders
+backend/temp_audio/
+backend/temp_uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

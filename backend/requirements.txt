@@ -1,0 +1,26 @@
+# Backend dependencies for Video Note Extractor
+
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Environment variables
+python-dotenv
+
+# YouTube download & audio extraction
+yt-dlp
+
+# Speech-to-text (Whisper)
+openai-whisper
+torch
+
+# Embeddings & Vector DB
+sentence-transformers
+faiss-cpu
+
+# Google Gemini AI
+google-generativeai
+
+# PDF export
+fpdf2
