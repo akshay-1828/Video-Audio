@@ -24,3 +24,4 @@ google-generativeai
 
 # PDF export
 fpdf2
+groq
